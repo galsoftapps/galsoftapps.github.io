@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://galsoftapps.github.io/sitemap.xml
